@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftScheduleNETBin Condition="'$(SftScheduleNETBin)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftSchedule NET 3.0\Bin</SftScheduleNETBin>
+  </PropertyGroup>
+</Project>
