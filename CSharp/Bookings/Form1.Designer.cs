@@ -44,7 +44,6 @@ namespace Bookings {
             this.buttonImport = new System.Windows.Forms.ToolStripButton();
             this.buttonExport = new System.Windows.Forms.ToolStripButton();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
-            this.buttonPreview = new System.Windows.Forms.ToolStripButton();
             this.buttonPrint = new System.Windows.Forms.ToolStripButton();
             this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
             this.buttonSave = new System.Windows.Forms.ToolStripButton();
@@ -211,7 +210,6 @@ namespace Bookings {
             this.buttonImport,
             this.buttonExport,
             this.toolStripSeparator3,
-            this.buttonPreview,
             this.buttonPrint,
             this.toolStripSeparator4,
             this.buttonSave,
@@ -281,22 +279,13 @@ namespace Bookings {
             this.toolStripSeparator3.Name = "toolStripSeparator3";
             this.toolStripSeparator3.Size = new System.Drawing.Size(6, 25);
             // 
-            // buttonPreview
-            // 
-            this.buttonPreview.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.buttonPreview.Name = "buttonPreview";
-            this.buttonPreview.Size = new System.Drawing.Size(60, 22);
-            this.buttonPreview.Text = "Print Pre&view...";
-            this.buttonPreview.ToolTipText = "Show the printed pages";
-            this.buttonPreview.Click += new System.EventHandler(this.buttonPreview_Click);
-            // 
             // buttonPrint
             // 
             this.buttonPrint.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
             this.buttonPrint.Name = "buttonPrint";
             this.buttonPrint.Size = new System.Drawing.Size(60, 22);
             this.buttonPrint.Text = "&Print...";
-            this.buttonPrint.ToolTipText = "Print the bookings shown";
+            this.buttonPrint.ToolTipText = "Show and print the pages of the bookings shown";
             this.buttonPrint.Click += new System.EventHandler(this.buttonPrint_Click);
             // 
             // toolStripSeparator4
@@ -391,7 +380,6 @@ namespace Bookings {
         private System.Windows.Forms.ToolStripButton buttonImport;
         private System.Windows.Forms.ToolStripButton buttonExport;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
-        private System.Windows.Forms.ToolStripButton buttonPreview;
         private System.Windows.Forms.ToolStripButton buttonPrint;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
         private System.Windows.Forms.ToolStripButton buttonSave;

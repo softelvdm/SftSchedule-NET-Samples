@@ -40,7 +40,6 @@ Partial Class Form1
         Me.ButtonImport = New System.Windows.Forms.ToolStripButton()
         Me.ButtonExport = New System.Windows.Forms.ToolStripButton()
         Me.ToolStripSeparator3 = New System.Windows.Forms.ToolStripSeparator()
-        Me.ButtonPreview = New System.Windows.Forms.ToolStripButton()
         Me.ButtonPrint = New System.Windows.Forms.ToolStripButton()
         Me.ToolStripSeparator4 = New System.Windows.Forms.ToolStripSeparator()
         Me.ButtonSave = New System.Windows.Forms.ToolStripButton()
@@ -194,7 +193,7 @@ Partial Class Form1
         'ToolStrip1
         '
         Me.ToolStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
-        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ButtonNew, Me.ToolStripSeparator1, Me.ButtonUndo, Me.ButtonRedo, Me.ToolStripSeparator2, Me.ButtonImport, Me.ButtonExport, Me.ToolStripSeparator3, Me.ButtonPreview, Me.ButtonPrint, Me.ToolStripSeparator4, Me.ButtonSave, Me.ButtonStartOver})
+        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ButtonNew, Me.ToolStripSeparator1, Me.ButtonUndo, Me.ButtonRedo, Me.ToolStripSeparator2, Me.ButtonImport, Me.ButtonExport, Me.ToolStripSeparator3, Me.ButtonPrint, Me.ToolStripSeparator4, Me.ButtonSave, Me.ButtonStartOver})
         Me.ToolStrip1.Location = New System.Drawing.Point(0, 0)
         Me.ToolStrip1.Name = "ToolStrip1"
         Me.ToolStrip1.Size = New System.Drawing.Size(1100, 25)
@@ -255,21 +254,13 @@ Partial Class Form1
         Me.ToolStripSeparator3.Name = "ToolStripSeparator3"
         Me.ToolStripSeparator3.Size = New System.Drawing.Size(6, 25)
         '
-        'ButtonPreview
-        '
-        Me.ButtonPreview.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text
-        Me.ButtonPreview.Name = "ButtonPreview"
-        Me.ButtonPreview.Size = New System.Drawing.Size(60, 22)
-        Me.ButtonPreview.Text = "Print Pre&view..."
-        Me.ButtonPreview.ToolTipText = "Show the printed pages"
-        '
         'ButtonPrint
         '
         Me.ButtonPrint.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text
         Me.ButtonPrint.Name = "ButtonPrint"
         Me.ButtonPrint.Size = New System.Drawing.Size(60, 22)
         Me.ButtonPrint.Text = "&Print..."
-        Me.ButtonPrint.ToolTipText = "Print the bookings shown"
+        Me.ButtonPrint.ToolTipText = "Show and print the pages of the bookings shown"
         '
         'ToolStripSeparator4
         '
@@ -355,7 +346,6 @@ Partial Class Form1
     Friend WithEvents ButtonImport As System.Windows.Forms.ToolStripButton
     Friend WithEvents ButtonExport As System.Windows.Forms.ToolStripButton
     Friend WithEvents ToolStripSeparator3 As System.Windows.Forms.ToolStripSeparator
-    Friend WithEvents ButtonPreview As System.Windows.Forms.ToolStripButton
     Friend WithEvents ButtonPrint As System.Windows.Forms.ToolStripButton
     Friend WithEvents ToolStripSeparator4 As System.Windows.Forms.ToolStripSeparator
     Friend WithEvents ButtonSave As System.Windows.Forms.ToolStripButton
