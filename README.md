@@ -32,7 +32,7 @@ The documentation's [Samples](https://softelvdm.com/Documentation/SftSchedule%20
 
 ## Building the samples
 
-1. Install SftSchedule/NET from the [product page](https://softelvdm.com/Store/Product-Detail/Name/SftSchedule%20NET%203%200?ProductId=3143); the free trial works. Setup installs the controls in `C:\Program Files (x86)\Softelvdm\SftSchedule NET 3.0\Bin`, where the sample projects look for them. The DemoSample also embeds the texts files from the installation's `Texts` folder.
+1. Install SftSchedule/NET from the [product page](https://softelvdm.com/Store/Product-Detail/Name/SftSchedule%20NET%203%200?ProductId=3143). The free trial works. Setup installs the controls in `C:\Program Files (x86)\Softelvdm\SftSchedule NET 3.0\Bin`, where the sample projects look for them. The DemoSample also embeds the texts files from the installation's `Texts` folder.
 2. Open a sample's `.sln` file in Visual Studio and run it.
 
 If the controls are installed in another folder, set the `SftScheduleNETBin` environment variable to their `Bin` folder, or change the default in `Directory.Build.props`.
